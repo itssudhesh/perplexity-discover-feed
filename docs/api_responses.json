@@ -6484,9 +6484,12 @@
           "banners": []
         }
       ],
-      "feed_uuid": "0d4ceccb-b062-422b-a3cd-d0f25f626f9c",
-      "next_token": "0d4ceccb-b062-422b-a3cd-d0f25f626f9c",
+      "feed_uuid": "b5592e60-47b1-415d-879c-f3937f35e60e",
+      "next_token": "b5592e60-47b1-415d-879c-f3937f35e60e",
       "cache_window_in_seconds": 900,
+      "push_notification_card": null,
+      "interest_picker_card": null,
+      "prefetch_threshold": 5,
       "banner_text": "ICE readies Somali arrests, Fuentes backers jeer Vance, and more"
     }
   }
